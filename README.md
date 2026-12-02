@@ -1,14 +1,22 @@
 # 안녕하세요, 양영근입니다
 
-Java와 Spring으로 백엔드를 개발합니다.
-
-약속 장소를 정하거나 여행 경비를 나누는 일에서 겪는 불편을 작은 서비스로 풀어봅니다.
+Java와 Spring으로 백엔드를 개발해 왔습니다. 요즘은 Kotlin과 TypeScript로 일상의 불편을 푸는 서비스를 만듭니다.
 
 ## 만들고 있는 것
 
-- [반반역](https://github.com/y2gcoder/banbanyeok). 대중교통 이동 시간과 환승 횟수를 비교해 만날 역을 추천합니다.
-- [노나노나](https://github.com/y2gcoder/nonanona) **(개발 중)**. 여행 영수증과 결제 캡처를 모아 일행끼리 원화로 정산하는 서비스입니다.
-- [타닥타닥](https://github.com/y2gcoder/tadaktadak). 입장 코드로 모여 픽셀 아트 겨울 방을 꾸미고 편지를 남깁니다.
+### 타닥타닥
+
+입장 코드로 친구들과 모여 픽셀 아트 겨울 거실을 꾸미고 편지를 남기는 웹앱입니다. TypeScript, React, Cloudflare Workers로 만들었습니다. [서비스 체험](https://tadaktadak.app/) · [코드](https://github.com/y2gcoder/tadaktadak)
+
+<img src="assets/tadaktadak-winter-room.png" width="520" alt="타닥타닥 공식 미리보기. 눈 내리는 창문, 벽난로, 장식한 트리와 선물 상자가 있는 픽셀 아트 겨울 거실.">
+
+### 반반역
+
+대중교통 이동 시간과 환승 횟수를 비교해 만날 역을 추천합니다. 서버는 Kotlin과 Ktor로 만들었습니다. [서비스 체험](https://banbanyeok.app/) · [코드](https://github.com/y2gcoder/banbanyeok)
+
+### 노나노나 (개발 중)
+
+여행 영수증과 결제 캡처를 정리해 일행끼리 원화로 정산하는 앱입니다. Android는 Kotlin, iOS는 Swift로 개발 중입니다. [코드](https://github.com/y2gcoder/nonanona)
 
 ## 개발 노트
 
