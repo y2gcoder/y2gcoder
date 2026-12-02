@@ -16,6 +16,11 @@ Java와 Spring으로 백엔드를 개발합니다.
 
 반반역은 가장 오래 걸리는 사람의 이동 시간이 짧은 역을 먼저 추천합니다. 그 시간이 같으면 사람 간 시간 차이가 작은 역을 우선합니다. 아래 결과 화면에서는 각자의 이동 시간과 2위 후보와의 차이를 함께 보여줍니다. [반반역의 추천 기준](https://github.com/y2gcoder/banbanyeok/blob/main/docs/00-brief.md)
 
+<details>
+<summary>반반역 추천 결과 화면 보기</summary>
+
 ![반반역 추천 결과. 가장 오래 걸리는 사람은 1위 후보인 동대문역사문화공원까지 22분, 2위 후보인 삼각지까지 23분 걸립니다.](assets/banbanyeok-result.png)
+
+</details>
 
 [블로그](https://y2gcoder.tistory.com/) · [이력서](https://y2gcoder.notion.site/42376d6fd6a24282bca606570e04feaa) · [이메일](mailto:y2gcoder@gmail.com)
